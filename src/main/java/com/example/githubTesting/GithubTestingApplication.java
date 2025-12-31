@@ -8,6 +8,7 @@ public class GithubTestingApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(GithubTestingApplication.class, args);
+		System.out.println("Hello world");
 	}
 
 }
